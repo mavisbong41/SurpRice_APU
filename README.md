@@ -63,7 +63,7 @@ Batch 6B. The Dashboard, Backend API and API Docs links are at the top of this p
 - API: FastAPI on Render Free (Singapore).
 - Database and authentication: Firebase project `surprice-af34c` on Spark.
 
-Current status and its evidence are kept in [PROGRESS.md](PROGRESS.md) (Batch 6B-Fix). In short: the deployment
+Current status and its evidence are kept in [docs/PROGRESS.md](docs/PROGRESS.md) (Batch 6B-Fix). In short: the deployment
 works against the real Firebase project, but the free Firestore plan allows 50,000 document reads a day, and the
 original read paths exhausted it within about an hour of one open workspace tab. Batch 6B-Fix cut the read cost of
 the main views by roughly 8-20x and made quota exhaustion fail fast with an explanation instead of hanging.
@@ -408,7 +408,7 @@ Since Batch 5C, the app can monitor **real measured laboratory data**: run-to-fa
 - Terms: the authors state the data are "publicly available" for validating prognostics algorithms and ask users to cite B. Wang, Y. Lei, N. Li, N. Li, *IEEE Trans. Reliability* 69(1):401–412, 2020, DOI 10.1109/TR.2018.2882682. The author has since published the dataset under **CC BY 4.0** (Zenodo record 24373802, Dec 2026), which allows redistribution with attribution. Raw data is still **not committed** (4.44 GB); only derived metrics and plots are, and imported assets store per-recording features with the attribution shown on the Real Bearing Data page.
 
 **Acquisition (reproducible):**
-1. From the authors' MediaFire folder (linked from https://biaowang.tech/xjtu-sy-bearing-datasets/ and the GitHub README), download `Data/XJTU-SY_Bearing_Datasets.part01.rar` … `part06.rar` (4.44 GB) into `backend/data/xjtu_sy/raw/`. Their SHA-256 hashes, as published by MediaFire, are in PROGRESS.md. The Dropbox mirror returned "shared link disabled" in November 2026.
+1. From the authors' MediaFire folder (linked from https://biaowang.tech/xjtu-sy-bearing-datasets/ and the GitHub README), download `Data/XJTU-SY_Bearing_Datasets.part01.rar` … `part06.rar` (4.44 GB) into `backend/data/xjtu_sy/raw/`. Their SHA-256 hashes, as published by MediaFire, are in [docs/PROGRESS.md](docs/PROGRESS.md). The Dropbox mirror returned "shared link disabled" in November 2026.
 2. Extract with any RAR5 tool that supports multi-volume archives into `backend/data/xjtu_sy/extracted/`. With only Windows' built-in `tar` (libarchive), concatenate the volumes and extract, then extract `part06.rar` on its own: libarchive could not cross the part05/part06 boundary. That leaves `Bearing3_4/1105.csv` unreadable; it is explicitly excluded and reported (see below).
 3. Run `py backend/bearing_train.py`. It checks recording counts against Table 3 and requires exactly 32,768 finite samples per recording.
 
