@@ -4,7 +4,7 @@
 
 <p><strong>AI predictive maintenance that warns SME rice mills before a machine breaks down, so repairs are planned instead of forced.</strong></p>
 
-<p><a href="https://surprice-tau.vercel.app">🌐 Dashboard</a> · <a href="https://surprice-api-cn17.onrender.com">⚙️ Backend API</a> · <a href="https://surprice-api-cn17.onrender.com/docs">📘 API Docs</a> · <a href="https://htmlpreview.github.io/?https://github.com/mavisbong41/SurpRice_APU/blob/main/docs/presentation/surprice-presentation.html">🖥️ HTML Presentation</a> · <a href="https://github.com/mavisbong41/SurpRice_APU/raw/main/docs/presentation/surprice-presentation.pptx">📊 PPTX Presentation</a></p>
+<p><a href="https://surprice-tau.vercel.app">🌐 Dashboard</a> · <a href="https://surprice-api-cn17.onrender.com">⚙️ Backend API</a> · <a href="https://surprice-api-cn17.onrender.com/docs">📘 API Docs</a> · <a href="https://htmlpreview.github.io/?https://github.com/mavisbong41/SurpRice_APU/blob/main/docs/presentation/surprice-presentation.html">🖥️ HTML Presentation</a> · <a href="https://github.com/mavisbong41/SurpRice_APU/raw/main/docs/presentation/surprice-presentation.pptx">📊 PPTX Presentation</a> · <a href="https://github.com/mavisbong41/SurpRice_APU/blob/main/docs/presentation/surprice-presentation.pdf">📄 PDF Presentation</a></p>
 
 <p><strong>Demo access:</strong> on the sign-in page, choose <code>Continue as guest</code>. No account needed; guest actions stay in a private sandbox.</p>
 
